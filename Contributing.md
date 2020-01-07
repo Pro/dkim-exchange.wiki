@@ -1,5 +1,3 @@
-# Contributing to dkim-exchange
-
 :tada::+1: First of all, thank you for contributing! :+1::tada:
 
 This document contains guidelines and helpful information for contributing to the dkim-exchange project.
