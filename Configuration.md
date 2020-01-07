@@ -1,6 +1,6 @@
 # Configuring the agent
 
-After installing the agent, you can use the Configuration.DkimSigner.exe within `C:\Program Files\Exchange DkimSigner` to configure the agent and all the settings. If the GUI doesn't work, you can also configure it manually (see section below).
+After installing the agent, you can use the Configuration.DkimSigner.exe within `C:\Program Files\Exchange DkimSigner` to configure the agent and all the settings. If the GUI doesn't work, you can also configure it manually (see [Manual Configuration](https://github.com/Pro/dkim-exchange/wiki/Configuration#Manual-Configuration)).
 
 Please Note:  
 If you have configured your server to only send in the TNEF message format, your mails will not be signed.
@@ -23,7 +23,7 @@ Set-RemoteDomain -Identity * -TNEFEnabled $false
 
 <img alt='Debug Helper' src='https://github.com/Pro/dkim-exchange/blob/master/Screenshots/DebugHelper.png' border='0' >
 
-## Manual configuration
+## Manual Configuration
 
 Open `C:\Program Files\Exchange DkimSigner\settigs.xml` and configure the DKIM agent.
 
