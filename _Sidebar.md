@@ -6,6 +6,8 @@
 
 [Installation](https://github.com/Pro/dkim-exchange/wiki/Installation)
 
+[Configuration](https://github.com/Pro/dkim-exchange/wiki/Configuration)
+
 [Troubleshooting](https://github.com/Pro/dkim-exchange/wiki/Troubleshooting)
 
 
