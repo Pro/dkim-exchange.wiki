@@ -8,6 +8,7 @@ We recommend to set up SPF (http://www.openspf.org) and DMARC (http://dmarc.org/
 
   * [Home](https://github.com/Pro/dkim-exchange/wiki)  
   * [Supported Versions](https://github.com/Pro/dkim-exchange/wiki/Supported-Versions)  
+    * [Changelog](https://github.com/Pro/dkim-exchange/wiki/Changelog)
   * [Requirements](https://github.com/Pro/dkim-exchange/wiki/Requirements)  
   * [Installation](https://github.com/Pro/dkim-exchange/wiki/Installation)  
     * [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
