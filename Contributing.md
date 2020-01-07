@@ -55,16 +55,30 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 
             >`{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}.Ex2019 CU3|Any CPU.ActiveCfg = Release|Any CPU`  
 
-            Insert a new line below (copy/paste the previous lines and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
+            Insert a new line below (copy/paste the previous line and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
 
             >`{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}.Ex2019 CU4|Any CPU.ActiveCfg = Release|Any CPU` 
 
             Save and close DkimSigner.sln
 
     2. Src/Configuration.DkimSigner/Constants.cs  
+        1. Locate the latest CU for the version of Exchange you are adding e.g. for Exchange 2019 CU3:  
+
+            >`{"15.2.464.5", "Exchange 2019 CU3"},`  
+        2. Insert a new line below (copy/paste the previous line and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
+
+            >`{"15.2.529.5", "Exchange 2019 CU4"}`  
+
+            >NOTE: Take care if the value you added is the last in the list, it should NOT have a comma (as per the CU4 example above). If your entry is before the last entry, it SHOULD have a comma (as per the CU3 example above).
+
+        3. Save and close Src/Configuration.DkimSigner/Constants.cs
+
     3. Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj  
+        1. Locate
     4. coverity.proj  
+        1. Locate
     5. install.ps1  
+        1. Locate
 
 >Refer e.g. to this commit: [f83924a](https://github.com/Pro/dkim-exchange/commit/f83924a3b9fef6c0dfd1b85526f6182207bac55b) for reference  
 
