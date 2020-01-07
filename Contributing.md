@@ -16,50 +16,63 @@ This document contains guidelines and helpful information for contributing to th
 
 If you want to help us supporting new Exchange Versions, please follow the steps below.
 
-For each Exchange Version we need the following files within the Lib directory:
-<pre>
-C:\Program Files\Microsoft\Exchange Server\V14\Public (or the corresponding directory for your version)
-Microsoft.Exchange.Data.Common.dll
-Microsoft.Exchange.Data.Common.xml
-Microsoft.Exchange.Data.Transport.dll
-Microsoft.Exchange.Data.Transport.xml
-</pre>
+For each Exchange version we need the following files within the Lib directory:
 
-1. Create a fork of our project in your account
-2. Create a new branch for your changes
+>Microsoft.Exchange.Data.Common.dll  
+>Microsoft.Exchange.Data.Common.xml  
+>Microsoft.Exchange.Data.Transport.dll  
+>Microsoft.Exchange.Data.Transport.xml  
+
+These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (where XX is the version number on your system). Alternatively, if you have the Exchange ISO, these files can be found in the \Setup\ServerRoles\Common directory of the image.
+
+>If using the ISO method, be sure to match the filenames correctly as there are many similarly named (_but incorrect_) files in the ISO which will break the build process.
+
+1. Create a fork of our project from your GitHub account
+2. Create a new branch for your changes (e.g. EX2019CU4)
 3. Add the above mentioned files (.dll and .xml) to your fork. Create a new directory for the corresponding Exchange version in the [Lib](https://github.com/Pro/dkim-exchange/tree/master/Lib) directory.
 4. If you are not familiar with Visual Studio or coding in C# please stop here and just create a new pull request. Otherwise continue with the following steps.
-5. Now you need to change each of the following files to include the new .dll. Refer e.g. to this commit: [f83924a](https://github.com/Pro/dkim-exchange/commit/f83924a3b9fef6c0dfd1b85526f6182207bac55b).  
+5. Now you need to change each of the following files to include the new .dll.
     1. DkimSigner.sln  
     2. Src/Configuration.DkimSigner/Constants.cs  
     3. Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj  
     4. coverity.proj  
     5. install.ps1  
-6. Make sure that everything compiles. See [Compiling](#compiling)
-7. Create a pull request
+
+>Refer e.g. to this commit: [f83924a](https://github.com/Pro/dkim-exchange/commit/f83924a3b9fef6c0dfd1b85526f6182207bac55b) for reference  
+
+6. Update the `Assembly Information` for each of the two projects (`Configuration.DkimSigner` and `Exchange.DkimSigner`)
+    1. Right click on the `Configuration.DkimSigner` project in Solution Explorer
+    2. Click on `Properties`
+    3. Click on `Assembly Information...`
+    4. Update the build numbers (`Assembly Version` and `File Version`) to match the build number you are creating (check the [Releases](https://github.com/Pro/dkim-exchange/releases) section to ensure you submit a release in line with the current version)
+    5. (Optional) Update the copyright year
+7. Make sure that everything [compiles](#compiling)
+8. Commit/push the changes to your local repository
+9. Create a pull request
 
 
 ### Compiling
 
-There are two projects in the Visual Studio Solution.
-To compile the `Configuration.DKIMSigner` executable just go to Project Menu and then `Build Solution`.
-To compile the .dll's for the Exchange Agent, go to Project Menu and then select  `Batch Build`. Make sure all the configurations are selected, then press Build. This will automatically link the agent DLLs with the correct version of the Exchange libraries.
+There are two projects in the Visual Studio Solution:
+
+To compile the `Configuration.DKIMSigner` executable just go to `Project` menu and then `Build Solution`.
+
+To compile the .dll's for the Exchange Agent, go to `Project` menu and then select `Batch Build`. Make sure all the configurations are selected, then press `Build`. This will automatically link the agent DLLs with the correct version of the Exchange libraries.
 
 ### Creating Releases
 
-1. Make sure that the new version number is set correctly in the Visual Studio Project AssemblyInfo (Right click project -> Settings -> Assembly Info). This needs to be updated for both projects, the configurator and the lib
-2. Optionally update the Copyright year
-3. Update the CHANGELOG.md
-4. Build all the .dll versions and the Configurator as described in the Compiling Section
-5. Commit the changed files, including resulting binary files (`Src/Exchange.DkimSigner/bin`, and `Src/Configuration.DkimSigner/bin/Release`)
-6. Push all the changes
-7. Go to GitHub -> Releases (https://github.com/Pro/dkim-exchange/releases)
-8. Create a new release. As the tag use the same version you used in step 1, e.g. `v3.2.0`. The title should summarize the release. And as text use the change log content. Just refer to previous releases.
-9. Create a new .zip File for the binary:
+> Before starting, ensure you have set your build versions (and optionally copyright year) correctly as per step 6 of the the [How to include support for newer Exchange Versions](https://github.com/Pro/dkim-exchange/wiki/Contributing/_edit#how-to-include-support-for-newer-exchange-versions) section
+
+1. Build all the .dll versions and the Configurator as described in the Compiling Section
+2. Commit the changed files, including resulting binary files (`Src/Exchange.DkimSigner/bin`, and `Src/Configuration.DkimSigner/bin/Release`)
+3. Push all the changes
+4. Go to GitHub -> Releases (https://github.com/Pro/dkim-exchange/releases)
+5. Create a new release. As the tag use the same version you used in step 6 of the the [How to include support for newer Exchange Versions](https://github.com/Pro/dkim-exchange/wiki/Contributing/_edit#how-to-include-support-for-newer-exchange-versions) section, e.g. `v3.2.0`. The title should summarize the release. And as text use the change log content. Just refer to previous releases.
+6. Create a new .zip File for the binary:
    Right-click on `Src/Configuration.DkimSigner/bin/Release` and then zip the folder. Rename the resulting .zip to `Configuration.DkimSigner.zip`. Make sure that this .zip does not contain any subfolders, but all the files directly.
-10. Add the .zip to the release
-11. Create the release as a pre-release. This will allow other users to test it as a beta version
-12. After two weeks or so just remove the pre-release flag, and it will be picked up by the configurator.exe as a new update
+7. Add the .zip to the release
+8. Create the release as a pre-release. This will allow other users to test it as a beta version
+9. After two weeks or so just remove the pre-release flag, and it will be picked up by the configurator.exe as a new update
 
 ### Debugging
 If you want to debug the .dll on your Exchange Server, you need to install [Visual Studio Remote Debugging](http://msdn.microsoft.com/en-us/library/vstudio/bt727f1t.aspx) on the Server.
