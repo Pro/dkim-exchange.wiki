@@ -9,7 +9,7 @@
 | 20.10.2019 | 3.2.1 |  New: Added support for Exchange 2016 CU14 |
 | 16.04.2019 | 3.2.0 |  New: Added support for Exchange 2013 CU22<br>New: Added support for Exchange 2016 CU11<br>New: Added support for Exchange 2016 CU12<br>New: Added support for Exchange 2019 Preview<br>New: Added support for Exchange 2019 RTM<br>New: Added support for Exchange 2019 CU1 |
 | 23.08.2018 | 3.1.1 |  New: Added support for Exchange Exchange 2013 CU21<br>New: Added support for Exchange 2016 CU10
-| 31.05.2018 | 3.1.0 |  New: Added support for Exchange Exchange 2013 CU20<br>New: Added support for Exchange 2016 CU9<br>Fix: Ignore Unknown header in header to sign list (#177)<br>Fix: Update through GUI not working due to SSL issue (#224) |
+| 31.05.2018 | 3.1.0 |  New: Added support for Exchange Exchange 2013 CU20<br>New: Added support for Exchange 2016 CU9<br>Fix: Ignore Unknown header in header to sign list ([#177](https://github.com/jstedfast/MimeKit/issues/177))<br>Fix: Update through GUI not working due to SSL issue ([#224](https://github.com/jstedfast/MimeKit/issues/224)) |
 | 12.10.2017 | 3.0.12 | New: Added support Exchange 2016 CU6<br>New: Added support Exchange 2016 CU7 |
 | 12.10.2017 | 3.0.11 | New: Support for Exchange 2013 SP1 CU17<br>New: Support for Exchange 2013 SP1 CU18 |
 | 24.05.2017 | 3.0.10 | New: Support for Exchange 2013 SP1 CU16 |
@@ -21,20 +21,20 @@
 | 13.07.2016 | 3.0.4 |  New: Support for Exchange 2016 CU2 |
 | 29.03.2016 | 3.0.3 |  New: Support for Exchange 2013 SP1 CU12 and 2016 CU1 |
 | 27.02.2016 | 3.0.2 |  Fix: Updated to MimeKit 1.2.21 (Fix to not enforce 7bit encoding of the body: https://github.com/jstedfast/MimeKit/issues/224)<br>Fix: Now using system variable for Program Files Folder install location instead of hard-coded `C:\Program Files` |
-| 17.01.2016 | 3.0.1 |  New: Switched to MimeKit implementation for DKIM signer<br>New: Better handling of private key reading and generation. Now using OpenSSL format<br>New: The configurator now checks if the public key in the DNS record matches the suggested value<br>New: The Control Panel now contains a link to the DKIM signer configurator<br>New: The DKIM signer can now be uninstalled using `Program and Features` from the control panel<br>New: Support for Exchange 2013 SP1 CU11<br>Fix: Various GUI improvements and smaller fixes<br>Fix: Agent 'Exchange DkimSigner' went async (#112)<br>Fix: GUI issues when running Exchange 2007 (#104) |
-| 30.10.2015 | 2.1.8 |  New: Support for Exchange 2016 RTM<br>Fix: Performance improvement by creating DKIM signer only once (#103 and #95)<br>Fix: Empty FromAddress (e.g. in NDR) is now handled correctly (#99)<br>Fix: Fixed install/upgrade taking wrong .exe after download (#102) |
+| 17.01.2016 | 3.0.1 |  New: Switched to MimeKit implementation for DKIM signer<br>New: Better handling of private key reading and generation. Now using OpenSSL format<br>New: The configurator now checks if the public key in the DNS record matches the suggested value<br>New: The Control Panel now contains a link to the DKIM signer configurator<br>New: The DKIM signer can now be uninstalled using `Program and Features` from the control panel<br>New: Support for Exchange 2013 SP1 CU11<br>Fix: Various GUI improvements and smaller fixes<br>Fix: Agent 'Exchange DkimSigner' went async ([#112](https://github.com/jstedfast/MimeKit/issues/112))<br>Fix: GUI issues when running Exchange 2007 ([#104](https://github.com/jstedfast/MimeKit/issues/104)) |
+| 30.10.2015 | 2.1.8 |  New: Support for Exchange 2016 RTM<br>Fix: Performance improvement by creating DKIM signer only once ([#103](https://github.com/jstedfast/MimeKit/issues/103) and [#95](https://github.com/jstedfast/MimeKit/issues/95))<br>Fix: Empty FromAddress (e.g. in NDR) is now handled correctly ([#99](https://github.com/jstedfast/MimeKit/issues/99))<br>Fix: Fixed install/upgrade taking wrong .exe after download ([#102](https://github.com/jstedfast/MimeKit/issues/102)) |
 | 22.09.2015 | 2.1.7 |  New: Support for Exchange 2013 SP1 CU10 |
-| 11.09.2015 | 2.1.6 |  Fix: Event Log Message `did not call Resume on the new thread` (#97) |
+| 11.09.2015 | 2.1.6 |  Fix: Event Log Message `did not call Resume on the new thread` ([#97](https://github.com/jstedfast/MimeKit/issues/97)) |
 | 21.08.2015 | 2.1.5 |  New: Support for Exchange 2016 Preview<br>New: Support for Exchange 2013 SP1 CU9<br>New: `--debug` command line parameter for debug tab<br>Fix: Check DNS TXT record (support multiline)<br>Fix: Better GUI multithreading<br>Fix: Improved install process<br>Fix: Improved domain lookup in DKIM Signer |
 | 26.03.2015 | 2.1.4 |  New: Support for Exchange 2013 SP1 CU8<br>Fix: Transparent background colors exception |
-| 28.12.2014 | 2.1.3 |  Fix: Update aborted with error that file can't be overwritten (#73)<br>New: Remember KeySize and show correct key size for existing keys<br>New: Support for Exchange 2013 SP1 CU7 |
+| 28.12.2014 | 2.1.3 |  Fix: Update aborted with error that file can't be overwritten ([#73](https://github.com/jstedfast/MimeKit/issues/73))<br>New: Remember KeySize and show correct key size for existing keys<br>New: Support for Exchange 2013 SP1 CU7 |
 | 27.11.2014 | 2.1.2 |  Fix: update/install from GUI not working (ZIP extraction failed). Introduced in 2.1.0 |
-| 27.11.2014 | 2.1.1 |  New: GUI shows now full changelog, including previous versions<br>Fix: Performance improvement for big attachments (#68) |
-| 27.11.2014 | 2.1.0 |  New: Support for PEM and DER encoded private keys<br>New: Added Debug log level<br>Fix: If subdomain and domain defined, uses wrong key (#67)<br>Fix: Other small bugfixes |
-| 17.09.2014 | 2.0.3 |  Fix: Wrong signature if subject contained colon and spaces. See issue #62 |
+| 27.11.2014 | 2.1.1 |  New: GUI shows now full changelog, including previous versions<br>Fix: Performance improvement for big attachments ([#68](https://github.com/jstedfast/MimeKit/issues/68)) |
+| 27.11.2014 | 2.1.0 |  New: Support for PEM and DER encoded private keys<br>New: Added Debug log level<br>Fix: If subdomain and domain defined, uses wrong key ([#67](https://github.com/jstedfast/MimeKit/issues/67))<br>Fix: Other small bugfixes |
+| 17.09.2014 | 2.0.3 |  Fix: Wrong signature if subject contained colon and spaces ([#62](https://github.com/jstedfast/MimeKit/issues/62)) |
 | 11.09.2014 | 2.0.2 |  New: The signer can now be configured through the GUI instead of manual XML editing<br>New: Installation, Update and Uninstall is now done by a simple click within GUI<br>New: Private key support (PEM, DER, XML)<br>New: Set agent priority through GUI<br>New: View Agent event log within GUI<br>Fix: Removed RecipientRule and SenderRule causing trouble when signing emails |
 | 21.03.2014 | 1.8.3 | 	Fix: RecipientRule now matching whole address<br>Fix: Invalid E-Mail address doesn't cause a crash anymore. Rule will be ignored if error.<br>Fix: E-Mail address parsing in .NET 3.5 (Exchange 2007 & 2010) |
-| 19.03.2014 | 1.8.2 |  Fix: recipient rule not evaluated correctly (#26) |
+| 19.03.2014 | 1.8.2 |  Fix: recipient rule not evaluated correctly ([#26](https://github.com/jstedfast/MimeKit/issues/26)) |
 | 12.03.2014 | 1.8.1 |  Fix: simple/simple signing fail introduced in version 1.7.0 |
 | 12.03.2014 | 1.8.0 |  New: 'Sender' config parameter |
 | 07.03.2014 | 1.7.0 |  New: relaxed canonicalization (Thanks to @AlexLaroche) |
