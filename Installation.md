@@ -48,6 +48,6 @@ To change the priority use `Set-TransportAgent -Identity "Exchange DkimSigner" -
 
 ## Problems?
 
-If you have any problems installing, please check out the [troubleshooting guideline](https://github.com/Pro/dkim-exchange/wiki/Troubleshooting). 
+If you have any problems installing, please check out the [troubleshooting section](https://github.com/Pro/dkim-exchange/wiki/Troubleshooting). 
 
 **Exchange 2013 SP1**: If you have any problems installing the agent on Exchange 2013 SP1 please first try to apply the fix mentioned in issue [#24](https://github.com/Pro/dkim-exchange/issues/24).
