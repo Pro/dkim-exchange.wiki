@@ -65,3 +65,34 @@ You can add as many domain items as you need. For each domain item, the domain, 
 This path may be relative or absolute.
 
 Possible values for `HeaderCanonicalization` and `BodyCanonicalization` are `Simple` (recommended) and `Relaxed`.
+
+### Logging
+The dkim signing agent logs by default all errors and warnings into EventLog.
+You can set the LogLevel in the `settings.xml` file:
+
+Possible values:
+* 0 = no logging
+* 1 = Error only
+* 2 = Warn+Error
+* 3 = Info+Warn+Error
+* 4 = Debug+Info+Warn+Error
+
+The debug level should only be enabled if you need to debug functionality. Otherwise it will fill up your EventLog unnecessarily. Debug messages are shown with the information icon but will begin with the keyword 'DEBUG:'
+
+## Creating the keys
+
+You can create the private and public keys using Configuration.DkimSigner.exe (recommended) or you can create them with any other tool and then select them within the GUI.
+
+You can use the following service for creating public and private keys:
+http://www.port25.com/support/domainkeysdkim-wizard/
+
+Or if you have a linux installation, use (from the opendkim package):  
+    `opendkim-genkey -D target_directory/ -d example.com -s sel2012`  
+or openssl:  
+    `openssl genrsa -out private.pem`  
+
+The keys have to be in PEM format.
+
+# Testing the setup
+
+If you want to test, if everything is working, simply send a mail to mailtest@unlocktheinbox.com and you will get an immediate response with the results of the DKIM check.
