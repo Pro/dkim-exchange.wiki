@@ -1,8 +1,8 @@
 # Installing the Transport Agent
 
-* [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)
-* [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)
-* [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)
+* [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
+* [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)  
+* [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)  
 
 ## Online Install
 
