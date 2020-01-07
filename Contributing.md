@@ -33,6 +33,34 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 4. If you are not familiar with Visual Studio or coding in C# please stop here and just create a new pull request. Otherwise continue with the following steps.
 5. Now you need to change each of the following files to include the new .dll.
     1. DkimSigner.sln  
+        1. Locate the `GlobalSection(SolutionConfigurationPlatforms)` section (around line 11)
+        2. Insert a new line for the version/build/CU you are adding
+
+            Locate the previous version to the one you are creating (e.g. `Ex2019 CU3|Any CPU = Ex2019 CU3|Any CPU` for Exchange Server 2019 CU3)  
+
+            Insert a new line below (copy/paste the previous line and update the version/CU accordingly) e.g. `Ex2019 CU3|Any CPU = Ex2019 CU3|Any CPU` for Exchange Server 2019 CU3
+        3. Locate the `GlobalSection(ProjectConfigurationPlatforms)` section (around line 71)
+
+            Locate the previous version to the one you are creating in in GUID `{3AF0EAB4-6135-4908-A659-5E3C974E4718}` (there are two lines required) e.g. for Exchange 2019 CU3:
+
+            >`{3AF0EAB4-6135-4908-A659-5E3C974E4718}.Ex2019 CU3|Any CPU.ActiveCfg = Ex2019 CU3|Any CPU`  
+            >`{3AF0EAB4-6135-4908-A659-5E3C974E4718}.Ex2019 CU3|Any CPU.Build.0 = Ex2019 CU3|Any CPU`
+
+            Insert two new lines below (copy/paste the previous lines and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
+
+            >`{3AF0EAB4-6135-4908-A659-5E3C974E4718}.Ex2019 CU4|Any CPU.ActiveCfg = Ex2019 CU4|Any CPU`  
+            >`{3AF0EAB4-6135-4908-A659-5E3C974E4718}.Ex2019 CU4|Any CPU.Build.0 = Ex2019 CU4|Any CPU`
+
+            Locate the previous version to the one you are creating in in GUID `{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}` (there is just one line this time) e.g. for Exchange 2019 CU3:
+
+            >`{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}.Ex2019 CU3|Any CPU.ActiveCfg = Release|Any CPU`  
+
+            Insert a new line below (copy/paste the previous lines and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
+
+            >`{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}.Ex2019 CU4|Any CPU.ActiveCfg = Release|Any CPU` 
+
+            Save and close DkimSigner.sln
+
     2. Src/Configuration.DkimSigner/Constants.cs  
     3. Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj  
     4. coverity.proj  
