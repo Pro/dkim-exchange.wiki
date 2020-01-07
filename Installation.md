@@ -4,7 +4,6 @@
 * [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)
 * [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)
 
-
 ## Online Install
 
 1. Download the latest GUI package: https://github.com/Pro/dkim-exchange/releases/latest (Configuration.DkimSigner.zip)  
