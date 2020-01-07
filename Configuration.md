@@ -9,7 +9,7 @@ To disable it, use the following powershell command (see also [#170](https://git
 Set-RemoteDomain -Identity * -TNEFEnabled $false
 ```
 
-## Configuration tool
+## Configuration Tool
 
 <img alt='Information' src='https://github.com/Pro/dkim-exchange/blob/master/Screenshots/Information.png' border='0' >
 
