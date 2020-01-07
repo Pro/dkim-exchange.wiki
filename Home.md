@@ -3,3 +3,18 @@
 This agent signs outgoing emails from your Exchange Server according to the DKIM specifications. It uses the DKIM signer implementation from the awesome [MimeKit](https://github.com/jstedfast/MimeKit) project.
 
 We recommend to set up SPF (http://www.openspf.org) and DMARC (http://dmarc.org/) too. Test your email setup by sending an email to mailtest@unlocktheinbox.com (you will get an automatically generated report).
+
+### Table of Contents
+
+  * [Home](https://github.com/Pro/dkim-exchange/wiki)  
+  * [Supported Versions](https://github.com/Pro/dkim-exchange/wiki/Supported-Versions)  
+  * [Requirements](https://github.com/Pro/dkim-exchange/wiki/Requirements)  
+  * [Installation](https://github.com/Pro/dkim-exchange/wiki/Installation)  
+    * [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
+    * [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)  
+    * [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)  
+  * [Uninstalling](https://github.com/Pro/dkim-exchange/wiki/Uninstalling)  
+  * [Updating/Upgrading](https://github.com/Pro/dkim-exchange/wiki/Updating-Upgrading)  
+  * [Configuration](https://github.com/Pro/dkim-exchange/wiki/Configuration)  
+  * [Troubleshooting](https://github.com/Pro/dkim-exchange/wiki/Troubleshooting)  
+  * [Contributing](https://github.com/Pro/dkim-exchange/wiki/Contributing)  
