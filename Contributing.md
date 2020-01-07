@@ -150,9 +150,36 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
         3. Save and close coverity.proj  
 
     5. install.ps1  
-        1. Locate
 
->Refer e.g. to this commit: [f83924a](https://github.com/Pro/dkim-exchange/commit/f83924a3b9fef6c0dfd1b85526f6182207bac55b) for reference  
+        1. Add the Exchange Server version/CU/build number to the changelog at the start of the file  e.g. for Exchange Server 2019 CU4: 
+
+            `# Exchange 2019 CU4 (15.2.529.5)` 
+
+        2. Locate the previous version to the one you are creating e.g. for Exchange Server 2019 CU3:  
+
+            `} elseif (($exchserver.admindisplayversion).major -eq 15 -and ($exchserver.admindisplayversion).minor -eq 2 -and ($exchserver.admindisplayversion).build -eq 464) {
+	$EXVER="Exchange 2019 CU3"`  
+
+        3. Insert a new line below (copy/paste the previous line and update the version/CU and build numbers accordingly) e.g. for Exchange Server 2019 CU4:  
+
+            `} elseif (($exchserver.admindisplayversion).major -eq 15 -and ($exchserver.admindisplayversion).minor -eq 2 -and ($exchserver.admindisplayversion).build -eq 529) {
+	$EXVER="Exchange 2019 CU4"`
+
+       >NOTE: Refer to [this](https://docs.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates?view=exchserver-2019) Microsoft article for Exchange Server versions and build numbers. The "Major", "Minor" and "Build" attributes must be updated for each version of Exchange or the installer will fail.  
+       >
+       >**Example**:
+       >
+       >Exchange Server 2019 CU4 has build number 15.2.529.5 which would translate to the following in the installer script:  
+       >  
+       >Major version: 15  
+       >Minor version: 2  
+       >Build version: 529  
+       >  
+       >The final value (in this case "5") is not used.
+
+        3. Save and close install.ps1      
+
+>Refer to this commit for a working example: [f83924a](https://github.com/Pro/dkim-exchange/commit/f83924a3b9fef6c0dfd1b85526f6182207bac55b).   
 
 6. Update the `Assembly Information` for each of the two projects (`Configuration.DkimSigner` and `Exchange.DkimSigner`)
     1. Right click on the `Configuration.DkimSigner` project in Solution Explorer
