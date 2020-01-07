@@ -62,7 +62,7 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 
             >`{8AA10740-EC1C-43D9-9BB2-9DF3F82A214F}.Ex2019 CU4|Any CPU.ActiveCfg = Release|Any CPU` 
 
-            Save and close DkimSigner.sln
+            Save and close `DkimSigner.sln`
 
     2. Src/Configuration.DkimSigner/Constants.cs  
         1. Locate the latest CU prior to the version of Exchange you are adding e.g. if you are adding Exchange 2019 CU4 and Exchange 2019 CU3 is already supported, then locate:  
@@ -74,7 +74,7 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 
             >NOTE: Take care if the value you added is the last in the list, it should NOT have a comma (as per the CU4 example above). If your entry is before the last entry, it SHOULD have a comma (as per the CU3 example above).
 
-        3. Save and close Src/Configuration.DkimSigner/Constants.cs
+        3. Save and close `Src/Configuration.DkimSigner/Constants.cs`
 
     3. Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj  
         1. Locate the `TargetFrameworkVersion` section  
@@ -135,10 +135,16 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
       <HintPath>..\..\Lib\Exchange 2019 CU4\Microsoft.Exchange.Data.Transport.dll</HintPath>
     </Reference>`   
 
-        2. Save and close Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj 
+        2. Save and close `Src/Exchange.DkimSigner/Exchange.DkimSigner.csproj` 
 
     4. coverity.proj  
-        1. Locate
+
+        1. Locate the previous version to the one you are creating e.g. for Exchange Server 2019 CU3:  
+
+        2. Insert a new line below (copy/paste the previous line and update the version/CU accordingly) e.g. for Exchange Server 2019 CU4:  
+
+        3. Save and close coverity.proj  
+
     5. install.ps1  
         1. Locate
 
