@@ -141,7 +141,11 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 
         1. Locate the previous version to the one you are creating e.g. for Exchange Server 2019 CU3:  
 
+            `<MSBuild Projects="DkimSigner.sln" Properties="Configuration=Ex2019 CU3;Platform=Any CPU" />`  
+
         2. Insert a new line below (copy/paste the previous line and update the version/CU accordingly) e.g. for Exchange Server 2019 CU4:  
+
+            `<MSBuild Projects="DkimSigner.sln" Properties="Configuration=Ex2019 CU4;Platform=Any CPU" />`  
 
         3. Save and close coverity.proj  
 
