@@ -33,12 +33,15 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
 4. If you are not familiar with Visual Studio or coding in C# please stop here and just create a new pull request. Otherwise continue with the following steps.
 5. Now you need to change each of the following files to include the new .dll.
     1. DkimSigner.sln  
-        1. Locate the `GlobalSection(SolutionConfigurationPlatforms)` section (around line 11)
-        2. Insert a new line for the version/build/CU you are adding
+        1. Locate the `GlobalSection(SolutionConfigurationPlatforms)` section (around line 11)  
 
-            Locate the previous version to the one you are creating (e.g. `Ex2019 CU3|Any CPU = Ex2019 CU3|Any CPU` for Exchange Server 2019 CU3)  
+            Locate the previous version to the one you are creating e.g. for Exchange Server 2019 CU3:  
 
-            Insert a new line below (copy/paste the previous line and update the version/CU accordingly) e.g. `Ex2019 CU3|Any CPU = Ex2019 CU3|Any CPU` for Exchange Server 2019 CU3
+            >`Ex2019 CU3|Any CPU = Ex2019 CU3|Any CPU`. 
+
+            Insert a new line below (copy/paste the previous line and update the version/CU accordingly) e.g. for Exchange Server 2019 CU4:  
+
+            `Ex2019 CU4|Any CPU = Ex2019 CU4|Any CPU`  
         3. Locate the `GlobalSection(ProjectConfigurationPlatforms)` section (around line 71)
 
             Locate the previous version to the one you are creating in in GUID `{3AF0EAB4-6135-4908-A659-5E3C974E4718}` (there are two lines required) e.g. for Exchange 2019 CU3:
@@ -62,7 +65,7 @@ These can be found at C:\Program Files\Microsoft\Exchange Server\VXX\Public (whe
             Save and close DkimSigner.sln
 
     2. Src/Configuration.DkimSigner/Constants.cs  
-        1. Locate the latest CU for the version of Exchange you are adding e.g. for Exchange 2019 CU3:  
+        1. Locate the latest CU prior to the version of Exchange you are adding e.g. if you are adding Exchange 2019 CU4 and Exchange 2019 CU3 is already supported, then locate:  
 
             >`{"15.2.464.5", "Exchange 2019 CU3"},`  
         2. Insert a new line below (copy/paste the previous line and update the versions/CUs accordingly) e.g. for Exchange 2019 CU4:
