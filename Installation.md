@@ -45,3 +45,9 @@ If you have problems installing the agent using the options above, you can use t
 Make sure that the DkimSigner Agent has a "low priority" (high priority number) so that it runs after other agents which might modify the headers. Best to set it to lowest priority (highest number).
 To get a list of all the Export Agents use the Command `Get-TransportAgent`
 To change the priority use `Set-TransportAgent -Identity "Exchange DkimSigner" -Priority 3`
+
+## Problems?
+
+If you have any problems installing, please check out the [troubleshooting guideline](https://github.com/Pro/dkim-exchange/wiki/Troubleshooting). 
+
+**Exchange 2013 SP1**: If you have any problems installing the agent on Exchange 2013 SP1 please first try to apply the fix mentioned in issue [#24](https://github.com/Pro/dkim-exchange/issues/24).
