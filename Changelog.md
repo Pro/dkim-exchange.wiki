@@ -4,7 +4,7 @@
 
 | Release Date | Version | Change(s) |
 | :--- | :----: | :---- |
-| 02.01.2020 | 3.2.3 | New: Added support for Exchange 2016 CU15<br>New: Added support for Exchange 2019 CU4 |
+| 08.01.2020 | 3.2.3 | New: Added support for Exchange 2016 CU15<br>New: Added support for Exchange 2019 CU4 |
 | 08.11.2019 | 3.2.2 |  New: Added support for Exchange 2019 CU3 |
 | 20.10.2019 | 3.2.1 |  New: Added support for Exchange 2016 CU14 |
 | 16.04.2019 | 3.2.0 |  New: Added support for Exchange 2013 CU22<br>New: Added support for Exchange 2016 CU11<br>New: Added support for Exchange 2016 CU12<br>New: Added support for Exchange 2019 Preview<br>New: Added support for Exchange 2019 RTM<br>New: Added support for Exchange 2019 CU1 |
