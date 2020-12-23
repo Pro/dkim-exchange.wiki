@@ -3,7 +3,7 @@
 * [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
 * [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)  
 * [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)
-* [Command Line Arguments](https://github.com/Pro/dkim-exchange/wiki/Installation#Command-Line)    
+* [Command Line Arguments](https://github.com/Pro/dkim-exchange/wiki/Installation#Command-Line-Arguments)    
 
 ## Online Install
 
@@ -47,7 +47,7 @@ Make sure that the DkimSigner Agent has a "low priority" (high priority number) 
 To get a list of all the Export Agents use the Command `Get-TransportAgent`
 To change the priority use `Set-TransportAgent -Identity "Exchange DkimSigner" -Priority 3`
 
-## Command Line
+## Command Line Arguments
 
 The Configuration.DkimSigner.exe file allows a number of command line options which are analogous to the above options.
 
