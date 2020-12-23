@@ -19,3 +19,7 @@ Before you update the Exchange Server, you have to make sure that the DKIM Signe
 2. Update the Exchange Server
 3. Update the DKIM Signer (using the configuration executable)
 4. Re-enable the DKIM Signer
+
+# Requesting New Builds
+
+We aim to supply new builds within a short period of time from Microsoft releasing new cumulative updates, however sometimes we don't spot that a new version has been released (or simply need a nudge) so please check the [issues](https://github.com/Pro/dkim-exchange/issues) to see if anybody else has already requested a new version and if not, create a request stating which version (e.g. Exchange 2019) and which CU (Cumulative Update, e.g. CU8) you need a build for and we will do our best to provide one ASAP.
