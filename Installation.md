@@ -57,7 +57,7 @@ This will launch the GUI mode installer which allows the selection between [onli
 
 ### Configuration.DkimSigner.exe --uninstall
 
-This will launch the GUI mode uninstaller (see also: [Uninstalling](https://github.com/Pro/dkim-exchange/wiki/Installation#Uninstalling))
+This will launch the GUI mode uninstaller (see also: [Uninstalling](https://github.com/Pro/dkim-exchange/wiki/Uninstalling))
 
 ### Configuration.DkimSigner.exe --debug
 
