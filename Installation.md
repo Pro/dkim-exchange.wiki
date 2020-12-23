@@ -2,7 +2,8 @@
 
 * [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
 * [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)  
-* [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)  
+* [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install)
+* [Command Line Arguments](https://github.com/Pro/dkim-exchange/wiki/Installation#Command-Line)    
 
 ## Online Install
 
@@ -45,6 +46,32 @@ If you have problems installing the agent using the options above, you can use t
 Make sure that the DkimSigner Agent has a "low priority" (high priority number) so that it runs after other agents which might modify the headers. Best to set it to lowest priority (highest number).
 To get a list of all the Export Agents use the Command `Get-TransportAgent`
 To change the priority use `Set-TransportAgent -Identity "Exchange DkimSigner" -Priority 3`
+
+## Command Line
+
+The Configuration.DkimSigner.exe file allows a number of command line options which are analogous to the above options.
+
+### Configuration.DkimSigner.exe --install
+
+This will launch the GUI mode installer which allows the selection between [online](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install) and [offline](https://github.com/Pro/dkim-exchange/wiki/Installation#Ofline-install) installation as mentioned above
+
+### Configuration.DkimSigner.exe --uninstall
+
+This will launch the GUI mode uninstaller
+
+### Configuration.DkimSigner.exe --debug
+
+This will launch the GUI in debug mode
+
+NOTE: In all cases the application will now check both for the presence of Exchange Server and also of the transport agent. How the application responds depends upon the scenario;
+
+### Exchange is not installed/detected
+
+This will almost certainly result in the application crashing. This is trapped and handled as gracefully as possible such that the GUI still shows up but it will be almost entirely unusable (but better than a .NET error...)
+
+### Exchange is installed but the application is not installed and/or the transport agent is not detected
+
+The application will perform a check to see if the application is installed and the transport agent enabled - if this is successful the application will launch as normal. If both checks fail, the application will launch in 'Install' mode allowing the selection between [online](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install) and [offline](https://github.com/Pro/dkim-exchange/wiki/Installation#Ofline-install) installation as mentioned above.
 
 ## Problems?
 
