@@ -8,7 +8,7 @@
     * [Online Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Online-install)  
     * [Offline Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Offline-install)  
     * [Manual Install](https://github.com/Pro/dkim-exchange/wiki/Installation#Manual-install) 
-    * [Command Line Arguments](https://github.com/Pro/dkim-exchange/wiki/Installation#Command-Line) 
+    * [Command Line Arguments](https://github.com/Pro/dkim-exchange/wiki/Installation#Command-Line-Arguments) 
   * [Uninstalling](https://github.com/Pro/dkim-exchange/wiki/Uninstalling)  
   * [Updating/Upgrading](https://github.com/Pro/dkim-exchange/wiki/Updating-Upgrading)  
   * [Configuration](https://github.com/Pro/dkim-exchange/wiki/Configuration)  
