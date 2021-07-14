@@ -4,7 +4,7 @@
 
 | Release Date | Version | Change(s) |
 | :--- | :----: | :---- |
-| 14.07.2021 | 3.3.3 | New: Added support for Exchange 2016 CU21<br>New: Added support for Exchange 2019 CU10 (thanks @MisterSausage) |
+| 14.07.2021 | 3.3.3 | New: Added support for Exchange 2016 CU21<br>New: Added support for Exchange 2019 CU10 (thanks [MisterSausage](https://github.com/MisterSausage) |
 | 26.03.2021 | 3.3.2 | New: Added support for Exchange 2016 CU20<br>New: Added support for Exchange 2019 CU9 |
 | 24.09.2020 | 3.2.9 | New: Added support for Exchange 2016 CU19<br>New: Added support for Exchange 2019 CU8<br>New: Add local DNS lookup option (Refer to [#322](https://github.com/Pro/dkim-exchange/pull/322), thanks [Luckyvb](https://github.com/Luckyvb))<br>Fix: Outdated build number in ExchangeDkimSigner.dll causing false new version notifications ([#321](https://github.com/Pro/dkim-exchange/issues/321)) |
 | 24.09.2020 | 3.2.8 | Bug fixes ([#317](https://github.com/Pro/dkim-exchange/issues/317) / [#319](https://github.com/Pro/dkim-exchange/issues/319) / [#320](https://github.com/Pro/dkim-exchange/issues/320)) |
